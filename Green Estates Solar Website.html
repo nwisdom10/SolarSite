@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Green Estates | Complete Solar Solutions in Connecticut</title>
+<meta name="claude:search" content="Marketing website for Green Estates, a Connecticut solar company. Home page with hero, trust badges and a grid of eight solar services, plus projects, contractors, about and a contact form that emails the company. Orange, green and black styling, similar to a contractor landing page.">
+<style>
+:root{--g:#1f8a2e;--o:#ff5a0a;--ink:#101418;--bg:#f4f5f6;--card:#fff;--mut:#5a626b;--line:#e3e6e9;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#f2f4f6;--bg:#12161a;--card:#1b2127;--mut:#a3acb5;--line:#2b333b;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#f2f4f6;--bg:#12161a;--card:#1b2127;--mut:#a3acb5;--line:#2b333b;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+/* header */
+header{background:var(--card);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 20px;max-width:1240px;margin:0 auto;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;line-height:1}
+.logo .sun{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 50% 60%,#ffb400 0 35%,var(--o) 36% 70%,transparent 71%);position:relative}
+.logo .sun:after{content:"";position:absolute;inset:18px 4px 4px;background:var(--g);transform:skewX(-20deg);border-radius:3px}
+.logo b{display:block;color:var(--g);font-size:26px;letter-spacing:1px;font-style:italic}
+.logo small{font-size:9px;color:var(--g);letter-spacing:.5px}
+.rt{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.info{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:700;flex-wrap:wrap;justify-content:flex-end}
+.info span small{display:block;font-weight:400;font-size:11px;color:var(--mut)}
+.ph:before{content:"\1F4DE ";}
+.nav{display:flex;gap:26px;font-size:13px;font-weight:600;flex-wrap:wrap}
+.nav a{padding-bottom:4px}.nav a.on{color:var(--g);border-bottom:2px solid var(--g)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--o);color:#fff;font-weight:700;padding:12px 22px;border-radius:6px;border:0;font-size:15px;cursor:pointer;font-family:inherit}
+.btn.out{background:rgba(0,0,0,.35);border:1px solid #fff}
+.btn.sm{padding:9px 18px;font-size:14px}
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;
+background:linear-gradient(90deg,rgba(8,10,12,.95) 0,rgba(8,10,12,.75) 45%,rgba(8,10,12,.1) 100%),
+linear-gradient(180deg,#ff9a3c 0,#c4541c 22%,#1c2a2e 48%,#0d1214 100%)}
+.hero:after{content:"";position:absolute;right:-5%;bottom:0;width:60%;height:55%;opacity:.55;
+background:repeating-linear-gradient(90deg,transparent 0 58px,rgba(255,255,255,.18) 58px 60px),repeating-linear-gradient(0deg,#1d3557 0 38px,rgba(255,255,255,.18) 38px 40px);
+transform:perspective(500px) rotateX(48deg);transform-origin:bottom}
+.hero .wrap{position:relative;z-index:2;padding-top:30px;padding-bottom:22px}
+.eyebrow{letter-spacing:4px;font-size:12px;font-weight:800;margin-bottom:10px}
+.hero h1{margin:0;font-size:clamp(38px,6vw,58px);line-height:.98;font-weight:900;text-transform:uppercase;max-width:560px}
+.hero h1 em{color:var(--o);font-style:normal;display:block}
+.hero p{max-width:480px;font-size:16px;line-height:1.45;margin:14px 0 18px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:30px;flex-wrap:wrap;margin-top:26px;font-size:13px;font-weight:700}
+.trust div{display:flex;gap:10px;align-items:center}.trust small{display:block;font-weight:400;font-size:12px;color:#d6dadd}
+.trust i{font-style:normal;font-size:24px}
+/* services */
+section{padding:34px 0}
+.eb{color:var(--g);letter-spacing:3px;font-size:12px;font-weight:800}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:18px}
+h2{margin:4px 0 0;font-size:clamp(26px,3.4vw,34px);font-weight:900}h2 em{color:var(--o);font-style:normal}
+.sh p{max-width:430px;font-size:13px;color:var(--mut);margin:0;line-height:1.4}
+.btn.ghost{background:transparent;color:var(--o);border:1.5px solid var(--o)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.1);position:relative;display:flex;flex-direction:column}
+.img{height:92px;background:var(--bg1,#2a4a7a)}
+.card .ic{position:absolute;top:70px;left:10px;width:42px;height:42px;background:var(--card);border-radius:50%;display:grid;place-items:center;font-size:22px}
+.card .bd{padding:10px 14px 14px 62px;margin-top:-2px}
+.card h3{margin:0 0 4px;font-size:15px}.card p{margin:0;font-size:12.5px;color:var(--mut);line-height:1.4}
+.card .ar{position:absolute;right:12px;bottom:8px;color:var(--o);font-weight:900}
+.panel{background:repeating-linear-gradient(90deg,transparent 0 30px,rgba(255,255,255,.25) 30px 31px),repeating-linear-gradient(0deg,#2c5b9c 0 22px,rgba(255,255,255,.25) 22px 23px)}
+.c1{background:linear-gradient(180deg,#6b5a4a,#3d3a38)}.c2{background:linear-gradient(180deg,#87b7e8 0,#2c5b9c 50%)}
+.c3{background:repeating-linear-gradient(45deg,#111 0 3px,#444 3px 6px)}.c4{background:linear-gradient(90deg,#2a2d30 0 40%,#d9dbdc 40%)}
+.c5{background:linear-gradient(180deg,#6aa84f 0,#2c5b9c 55%)}.c6{background:linear-gradient(180deg,#68b25a 0,#2c5b9c 50%)}
+.c7{background:linear-gradient(180deg,#8fa7bf 0,#33567d 60%)}.c8{background:repeating-linear-gradient(0deg,#f1f4fb 0 14px,#c9d3ea 14px 15px)}
+/* other sections */
+.alt{background:var(--card)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:18px}
+.box h3{margin:0 0 6px}.box p{margin:0;color:var(--mut);font-size:14px;line-height:1.5}
+.lead{max-width:760px;color:var(--mut);line-height:1.6}
+.ct{display:grid;grid-template-columns:1fr 1.3fr;gap:30px}
+form{background:var(--card);padding:22px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.1);display:grid;gap:12px}
+label{font-size:13px;font-weight:700;display:grid;gap:5px}
+input,select,textarea{font:inherit;padding:11px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+footer{background:#0d1214;color:#c8ced3;text-align:center;padding:22px;font-size:13px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}.cols,.ct{grid-template-columns:1fr}.rt{align-items:flex-start}.info{justify-content:flex-start}}
+@media(max-width:520px){.grid,.row{grid-template-columns:1fr}.hero:after{opacity:.3}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hd">
+  <a class="logo" href="#home"><span class="sun"></span><span><b>GREEN ESTATES</b><small>COMPLETE SOLAR SOLUTIONS</small></span></a>
+  <div class="rt">
+   <div class="info">
+    <span class="ph">914-487-9410</span><span class="ph">203-402-9280</span>
+    <span>&#128205; Based in Waterbury, CT<small>Serving all of Connecticut</small></span>
+    <span>&#9993;&#65039; operations@ctgreenestates.net</span>
+    <a class="btn sm" href="#contact">Request a Quote &rarr;</a>
+   </div>
+   <nav class="nav"><a class="on" href="#home">Home</a><a href="#services">Services &#8964;</a><a href="#projects">Projects</a><a href="#contractors">For Contractors</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div>
+ </div>
+</header>
+
+<main id="home">
+<div class="hero">
+ <div class="wrap">
+  <div class="eyebrow">RESIDENTIAL &nbsp;/&nbsp; COMMERCIAL &nbsp;/&nbsp; SERVICE &nbsp;/&nbsp; SUBCONTRACTING</div>
+  <h1>Complete Solar <em>Solutions</em></h1>
+  <p>Installation, removal and reinstallation, repairs, maintenance, and custom solar solutions for homes, businesses, and contractor partners across Connecticut.</p>
+  <div class="cta"><a class="btn" href="#contact">&#128196; Request a Free Estimate &rarr;</a><a class="btn out" href="tel:2034029280">&#128222; Call (203) 402-9280</a></div>
+  <div class="trust">
+   <div><i>&#128737;&#65039;</i>Licensed &amp; Insured</div>
+   <div><i>&#127970;</i><span>HIC #0701311<small>Home Improvement Contractor</small></span></div>
+   <div><i>&#9889;</i><span>Electrical License<small>ELC.0207116-E1</small></span></div>
+   <div><i>&#128205;</i><span>CT Based<small>Serving All of Connecticut</small></span></div>
+   <div><i>&#129309;</i><span>Residential &amp;<small>Commercial Projects</small></span></div>
+  </div>
+ </div>
+</div>
+
+<section id="services"><div class="wrap">
+ <div class="sh"><div><div class="eb">OUR SERVICES</div><h2>Full-Service Solar Solutions in <em>Connecticut</em></h2></div>
+ <p>From new installations to system service and complex removals, we provide reliable, efficient, and professional solar solutions for homeowners, businesses, and contractor partners.</p>
+ <a class="btn ghost sm" href="#services">View All Services &rarr;</a></div>
+ <div class="grid">
+  <a class="card" href="#contact"><div class="img c1"></div><div class="ic">&#128260;</div><div class="bd"><h3>Solar Removal &amp; Reinstallation (R&amp;R)</h3><p>Safe and efficient panel removal and reinstall for roof replacements, repairs, and upgrades.</p></div><span class="ar">&rarr;</span></a>
+  <a class="card" href="#contact"><div class="img c2 panel"></div><div class="ic">&#9728;&#65039;</div><div class="bd"><h3>New Solar Installations</h3><p>Residential and commercial installations using industry leading equipment.</p></div><span class="ar">&rarr;</span></a>
+  <a class="card" href="#contact"><div class="img c3"></div><div class="ic">&#128062;</div><div class="bd"><h3>Critter Guards</h3><p>Protect your system from pests and extend the life of your investment.</p></div><span class="ar">&rarr;</span></a>
+  <a class="card" href="#contact"><div class="img c4"></div><div class="ic">&#128295;</div><div class="bd"><h3>Service &amp; Diagnostics</h3><p>Troubleshooting, system checks, repairs, and performance optimization.</p></div><span class="ar">&rarr;</span></a>
+  <a class="card" href="#contact"><div class="img c5 panel"></div><div class="ic">&#128167;</div><div class="bd"><h3>Panel Cleaning</h3><p>Keep your system performing at its best with professional panel cleaning.</p></div><span class="ar">&rarr;</span></a>
+  <a class="card" href="#contact"><div class="img c6 panel"></div><div class="ic">&#9728;&#65039;</div><div class="bd"><h3>Ground Mount Systems</h3><p>Custom design and installation for residential and commercial projects.</p></div><span class="ar">&rarr;</span></a>
+  <a class="card" href="#contact"><div class="img c7 panel"></div><div class="ic">&#127970;</div><div class="bd"><h3>Commercial Solar</h3><p>Scalable solutions for businesses, property owners, and developers.</p></div><span class="ar">&rarr;</span></a>
+  <a class="card" href="#contact"><div class="img c8"></div><div class="ic">&#128196;</div><div class="bd"><h3>Plan Set Review</h3><p>Review and field experience with AHJ requirements, racking, and system design.</p></div><span class="ar">&rarr;</span></a>
+ </div>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+ <div class="eb">PROJECTS</div><h2>Recent <em>Work</em></h2>
+ <p class="lead">Add photos and details of completed Connecticut installs here. Edit this section in index.html.</p>
+ <div class="cols">
+  <div class="box"><h3>Residential Roof Mount</h3><p>Full system install on a Connecticut home.</p></div>
+  <div class="box"><h3>Commercial Rooftop</h3><p>Scalable array for a local business.</p></div>
+  <div class="box"><h3>Ground Mount Array</h3><p>Custom racking design for a large property.</p></div>
+ </div>
+</div></section>
+
+<section id="contractors"><div class="wrap">
+ <div class="eb">FOR CONTRACTORS</div><h2>Subcontracting <em>Partner</em></h2>
+ <p class="lead">Roofers, electricians and solar companies: we offer removal and reinstallation, service calls, installs and plan set review as a reliable subcontractor. Send us your project details and we will get back to you quickly.</p>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap">
+ <div class="eb">ABOUT</div><h2>Connecticut <em>Solar Experts</em></h2>
+ <p class="lead">Green Estates is a licensed and insured Connecticut solar contractor based in Waterbury (HIC #0701311, Electrical License ELC.0207116-E1). We serve homeowners, businesses and contractor partners statewide.</p>
+</div></section>
+
+<section id="contact"><div class="wrap ct">
+ <div><div class="eb">CONTACT</div><h2>Request a <em>Free Estimate</em></h2>
+  <p class="lead">Tell us about your project and we will reply by email or phone.</p>
+  <p><b>Phone:</b> 914-487-9410 / 203-402-9280<br><b>Email:</b> operations@ctgreenestates.net<br><b>Location:</b> Waterbury, CT</p></div>
+ <!-- The form emails the company through FormSubmit. Change the email in the action URL below. -->
+ <form action="https://formsubmit.co/nwmaster6@gmail.com" method="POST">
+  <input type="hidden" name="_subject" value="New website inquiry - Green Estates">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="true">
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+  <div class="row"><label>Name<input name="name" required></label><label>Phone<input name="phone" type="tel"></label></div>
+  <label>Email<input name="email" type="email" required></label>
+  <label>Service needed<select name="service"><option>New Solar Installation</option><option>Solar Removal &amp; Reinstallation</option><option>Service &amp; Diagnostics</option><option>Critter Guards</option><option>Panel Cleaning</option><option>Ground Mount</option><option>Commercial Solar</option><option>Plan Set Review</option><option>Subcontracting</option></select></label>
+  <label>Message<textarea name="message" required></textarea></label>
+  <button class="btn" type="submit">Send Request &rarr;</button>
+ </form>
+</div></section>
+</main>
+<footer>&copy; 2026 Green Estates Complete Solar Solutions &middot; HIC #0701311 &middot; ELC.0207116-E1 &middot; Waterbury, CT</footer>
+</body>
+</html>
